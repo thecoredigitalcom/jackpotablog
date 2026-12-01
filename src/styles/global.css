@@ -150,8 +150,6 @@ main.wrap { padding-block: 0 56px; }
 .prose figure { margin: 1.4em 0; }
 .prose figure img { margin: 0; width: 100%; }
 .prose figcaption { font-size: 14px; color: #a8a8a8; margin-top: 8px; }
-/* Game tiles inside list posts: tile-sized, centered */
-.prose figure.tile { max-width: 260px; margin-left: auto; margin-right: auto; }
 /* Phone screenshots: keep them phone-sized instead of full column width */
 .prose figure.phone { max-width: 320px; margin-left: auto; margin-right: auto; }
 .prose figure.phone figcaption { text-align: center; }
