@@ -39,6 +39,8 @@ It also helps to know how big each of these corners of the lobby is.
   <figcaption>Slots in our lobby by game type (December 1, 2026). Groups overlap, so they don't add up to the total.</figcaption>
 </figure>
 
+One more thing all ten have in common: each game page on Jackpota shows the Community Jackpot, a shared Gold Coin jackpot that sits across the lobby rather than inside any single game. It's a nice reminder that you're playing alongside everyone else in the lobby, even when you're spinning on your own. If shared jackpots are new to you, our guide to [how one jackpot is shared across many games](/progressive-jackpot-slots-shared-jackpots-explained/) explains the idea.
+
 ## Hold & Win: when you like a round that builds
 
 Hold & Win is the biggest group in the lobby, and I don't think that's an accident. The idea reads instantly: certain symbols lock in place, the empty spots spin again, and the board slowly fills up. Instead of every spin wiping the slate clean, a round has a little arc to it, a beginning, a middle and an end. You can follow along without opening a single rules screen. If you'd like the full walk-through, our [Hold & Win slots explainer](/hold-win-slots-explained-how-respins-bonus-symbols-and-jackpots-work/) covers it step by step, and the whole collection lives in the [Hold & Win games category](https://www.jackpota.com/games/slots/hold-and-win).
