@@ -19,18 +19,16 @@ Ask a few people what makes a slot fun and you'll get very different answers. On
 
 That's the thinking behind this list. We looked at the Jackpota slots that drew the most search interest in the US over the past three months, picked ten, and grouped them by the kind of experience they offer. The numbers follow the groups, not a ranking, so start with whichever type sounds like you. Everything here is free to play with Gold Coins, purely for fun.
 
-| # | Game | Type | Studio | What you'll see on screen |
-|---|---|---|---|---|
-| 1 | 777 Jackpot Diamond Hold & Win Deluxe | Hold & Win | Gaming Corps | Fruit reels with sparkling diamonds |
-| 2 | 4 Pots Riches: Hold and Win | Hold & Win | Playson | Multi, Collect and Mystery pots |
-| 3 | 3 Super Hot Chillies Hold and Win | Hold & Win | 3 Oaks | Chili bunches over a town square |
-| 4 | Mad Hit Diamonds | Classic | Ruby Play | Three reels and a Mad Hit diamond |
-| 5 | 3 Wild Jokers Carnival | Classic | NetGaming | Classic reels on a circus stage |
-| 6 | American Wonder Reels | Classic | NetGaming | A bridge and a city skyline at night |
-| 7 | Lucky Ducky | Feature-packed | BGaming | A grid full of rubber ducks |
-| 8 | Fireworks Megaways | Feature-packed | Big Time Gaming | A backyard party at dusk |
-| 9 | Mining Loaded Pots | Feature-packed | M2Play | Mine carts under a rainbow |
-| 10 | Mad Hit Ho Ho Hot Pudding | Seasonal | Ruby Play | Pies, snowmen and Santa |
+1. [777 Jackpot Diamond Hold & Win Deluxe](#1-777-jackpot-diamond-hold--win-deluxe) – Hold & Win
+2. [4 Pots Riches: Hold and Win](#2-4-pots-riches-hold-and-win) – Hold & Win
+3. [3 Super Hot Chillies Hold and Win](#3-3-super-hot-chillies-hold-and-win) – Hold & Win
+4. [Mad Hit Diamonds](#4-mad-hit-diamonds) – Classic
+5. [3 Wild Jokers Carnival](#5-3-wild-jokers-carnival) – Classic
+6. [American Wonder Reels](#6-american-wonder-reels) – Classic
+7. [Lucky Ducky](#7-lucky-ducky) – Feature-packed
+8. [Fireworks Megaways](#8-fireworks-megaways) – Feature-packed
+9. [Mining Loaded Pots](#9-mining-loaded-pots) – Feature-packed
+10. [Mad Hit Ho Ho Hot Pudding](#10-mad-hit-ho-ho-hot-pudding) – Seasonal
 
 It also helps to know how big each of these corners of the lobby is.
 
