@@ -166,3 +166,69 @@ main.wrap { padding-block: 0 56px; }
 .prose .video-card .label { display: block; padding: 10px 12px; font-size: 15px; color: var(--white); background: var(--panel); }
 .prose .video-card:hover .label { color: var(--gold); }
 @media (max-width: 600px) { .prose .video-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Review / social-proof components (first used in /jackpota-review/). Reusable in any post. */
+.prose .rv-glance { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 1.6em 0; }
+.prose .rv-tile { display: flex; flex-direction: column; gap: 4px; padding: 20px 18px; border-radius: var(--radius); background: linear-gradient(160deg, #222 0%, var(--panel) 60%); box-shadow: inset 0 0 0 1px #2e2e2e; text-decoration: none; color: var(--text); transition: box-shadow .2s, transform .2s; }
+.prose a.rv-tile:hover { box-shadow: inset 0 0 0 1px var(--gold), 0 0 24px rgba(251,171,0,.18); transform: translateY(-2px); }
+.prose .rv-tile .k { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #8d8d8d; }
+.prose .rv-tile .v { font-size: 38px; font-weight: 700; line-height: 1.05; color: var(--white); }
+.prose .rv-tile .v small { font-size: 16px; font-weight: 500; color: #8d8d8d; }
+.prose .rv-tile .s { font-size: 14px; }
+.prose .rv-tile .go { margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 500; color: var(--gold); }
+.prose .rv-stars { color: var(--gold); letter-spacing: 2px; font-size: 17px; line-height: 1; }
+.prose .rv-stars .off { color: #444; }
+
+.prose .rv-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 1.4em 0 1.8em; }
+.prose .rv-grid.one { grid-template-columns: minmax(0, 1fr); }
+.prose .rv-card { margin: 0; display: flex; flex-direction: column; gap: 12px; padding: 20px 20px 16px; border-radius: var(--radius); background: var(--panel); box-shadow: inset 0 0 0 1px #2a2a2a; }
+.prose .rv-card blockquote { margin: 0; padding: 0; border: 0; font-size: 17px; line-height: 1.5; color: var(--white); }
+.prose .rv-card blockquote::before { content: '\201C'; } .prose .rv-card blockquote::after { content: '\201D'; }
+.prose .rv-card figcaption { margin: auto 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: #9a9a9a; }
+.prose .rv-src { display: inline-block; padding: 3px 10px; border-radius: 999px; font-weight: 500; font-size: 12px; background: #262626; color: var(--white); }
+.prose .rv-ver { color: #1ee05c; font-weight: 500; }
+.prose .rv-ver::before { content: '\2713\00a0'; }
+
+.prose .rv-feature { position: relative; margin: 1.6em 0; padding: 30px 30px 24px 74px; border-radius: 14px; background: radial-gradient(circle at 0 0, rgba(251,171,0,.16), transparent 55%), var(--panel); box-shadow: inset 0 0 0 1px rgba(251,171,0,.45); }
+.prose .rv-feature::before { content: '\201C'; position: absolute; left: 22px; top: 6px; font: 700 76px/1 Georgia, serif; color: var(--gold); }
+.prose .rv-feature blockquote { margin: 0; padding: 0; border: 0; font-size: 24px; font-weight: 500; line-height: 1.35; color: var(--white); }
+.prose .rv-feature figcaption { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: #9a9a9a; }
+
+.prose .rv-thread { margin: 1.4em 0; padding: 22px; border-radius: 14px; background: var(--panel); box-shadow: inset 0 0 0 1px #2a2a2a; display: grid; gap: 14px; }
+.prose .rv-msg { max-width: 88%; padding: 14px 16px; border-radius: 14px; font-size: 15px; line-height: 1.55; }
+.prose .rv-msg p { margin: 6px 0 0; }
+.prose .rv-msg .who { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #9a9a9a; }
+.prose .rv-msg.player { background: #242424; color: var(--white); border-top-left-radius: 4px; }
+.prose .rv-msg.us { justify-self: end; background: rgba(251,171,0,.1); box-shadow: inset 0 0 0 1px rgba(251,171,0,.35); color: var(--white); border-top-right-radius: 4px; }
+.prose .rv-msg.us .who b { color: var(--gold); }
+.prose .rv-thread .note { font-size: 13px; color: #8d8d8d; margin: 0; }
+
+.prose .rv-social { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 1.4em 0 1.8em; }
+.prose .rv-soc { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: var(--radius); background: var(--panel); box-shadow: inset 0 0 0 1px #2a2a2a; text-decoration: none; color: var(--text); transition: box-shadow .2s; }
+.prose .rv-soc:hover { box-shadow: inset 0 0 0 1px var(--gold); }
+.prose .rv-soc svg { flex: none; width: 36px; height: 36px; padding: 8px; border-radius: 50%; background: var(--gold); color: #000; }
+.prose .rv-soc span { display: flex; flex-direction: column; line-height: 1.3; font-size: 13px; min-width: 0; }
+.prose .rv-soc b { font-size: 15px; font-weight: 500; color: var(--white); }
+
+.prose .rv-cta { margin: 1.8em 0; padding: 26px; border-radius: 14px; text-align: center; background: radial-gradient(circle at 50% 0, rgba(251,171,0,.18), transparent 70%), var(--panel); box-shadow: inset 0 0 0 1px #2e2e2e; }
+.prose .rv-cta p { margin: 0 0 14px; color: var(--white); font-size: 17px; }
+.prose .rv-btn { display: inline-block; padding: 11px 22px; border-radius: 8px; background: var(--gold); color: #000 !important; font-weight: 500; text-decoration: none; }
+.prose .rv-btn:hover { filter: brightness(1.08); }
+
+@media (max-width: 700px) {
+  .prose .rv-glance, .prose .rv-grid, .prose .rv-social { grid-template-columns: minmax(0, 1fr); }
+  .prose .rv-glance { gap: 10px; }
+  .prose .rv-feature { padding: 26px 20px 20px 56px; } .prose .rv-feature::before { left: 14px; font-size: 60px; }
+  .prose .rv-feature blockquote { font-size: 20px; }
+  .prose .rv-msg { max-width: 100%; }
+}
+.prose .rv-ask { margin: .2em 0 .6em; font-size: 30px; font-weight: 500; line-height: 1.2; color: var(--white); }
+.prose .rv-ask::before { content: '\201C'; color: var(--gold); } .prose .rv-ask::after { content: '\201D'; color: var(--gold); }
+@media (max-width: 700px) { .prose .rv-ask { font-size: 24px; } }
+@media (max-width: 700px) {
+  .prose .rv-glance { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .prose .rv-glance > :last-child { grid-column: 1 / -1; }
+  .prose .rv-tile { padding: 16px 14px; } .prose .rv-tile .v { font-size: 32px; }
+  .prose .rv-social { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .prose .rv-soc { padding: 12px; gap: 10px; } .prose .rv-soc svg { width: 32px; height: 32px; padding: 7px; }
+}
