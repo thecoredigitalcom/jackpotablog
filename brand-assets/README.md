@@ -37,6 +37,7 @@ See the main README's featured image rules for size and safe area.
 | Best Mobile Slots at Jackpota | No character; phone with slot reels is the hero (teal) | Reels phone from the post's previous featured image |
 | How to Keep Social Casino Games Fun | Pink JACKPOT slot machine with a gold stopwatch (magenta); green coins recolored gold | Post's previous featured image, cut out |
 | Progressive Jackpot Slots: How One Jackpot Is Shared Across Many Games | Crowned gorilla (`char-chonky-kong.png`) behind a gold JACKPOT marquee sign, with a stack of game tiles (green glow); tile badge and cut edges hidden behind coins | Chonky Kong: Hold & Win game tile on jackpota.com |
+| Jackpota Review: What the Community Has to Say | No character; five glossy gold stars over three review speech bubbles quoting real player reviews (purple glow) | Built in HTML/CSS from brand-kit coins and logo |
 
 Character art from the brand kit's promo banners (owl, wolf, tiger, buffalo, fortune god, cupid, tiki, mariachi and others) can be cut out for future posts. Remove any baked-in badges, text and green SC bills.
 
