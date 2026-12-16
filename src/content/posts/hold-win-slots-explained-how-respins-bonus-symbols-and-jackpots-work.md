@@ -57,13 +57,13 @@ The two are often paired, so they're easy to blur together. Hold & Win describes
 
 [Cleopatra Wilds Hold and Win](https://www.jackpota.com/games/slots/cleopatra-wilds-hold-and-win) is a good example. It pairs the Hold & Win feature with Sticky Wilds, a free-spin round and several named jackpot tiers. Our own [Jackpota Hold and Win](https://www.jackpota.com/games/slots/jackpota-hold-and-win) takes the same core format and connects it to Jackpota jackpot features.
 
-Labels like Mini, Minor, Major and Grand tell you where a jackpot sits in a game's hierarchy. They don't tell you how that game handles it. For that, the game's own rules are the only reliable source.
+Labels like [Mini, Minor, Major and Grand](/what-are-jackpot-slots-mini-minor-major-grand-explained/) tell you where a jackpot sits in a game's hierarchy. They don't tell you how that game handles it. For that, the game's own rules are the only reliable source.
 
 ## Hold & Win vs. free-spin features
 
 The quickest way to tell them apart is to watch the reels.
 
-In a typical free-spin feature, every spin starts over with a new reel layout, even if extras like wilds or multipliers are active. Hold & Win keeps part of the previous result: locked symbols stay, and only the open spaces spin. Instead of a series of separate spins, you're watching one board develop.
+In a typical free-spin feature, every spin starts over with a new reel layout, even if extras like [wilds or multipliers](/wilds-scatters-and-multipliers-a-beginners-guide-to-slot-symbols/) are active. Hold & Win keeps part of the previous result: locked symbols stay, and only the open spaces spin. Instead of a series of separate spins, you're watching one board develop.
 
 The two can live in the same game, too. Cleopatra Wilds Hold and Win includes both.
 

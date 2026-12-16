@@ -41,7 +41,7 @@ That is an unusual way to build a series. Instead of following a character, play
 
 ### It is a flexible frame
 
-Because the lock-and-respin core is so simple, studios can layer almost anything on top. Some add jackpot tiers above the reels. Others add multipliers, collector symbols or special symbols that change how a round plays. The grid size changes too.
+Because the lock-and-respin core is so simple, studios can layer almost anything on top. Some add [jackpot tiers](/what-are-jackpot-slots-mini-minor-major-grand-explained/) above the reels. Others add multipliers, collector symbols or special symbols that change how a round plays. The grid size changes too.
 
 Browsing Jackpota's Hold & Win category, a few variations stand out:
 

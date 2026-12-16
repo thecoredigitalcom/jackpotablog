@@ -6,7 +6,7 @@ export const SITE = {
   name: 'Jackpota Blog',
   title: 'The Official Blog of Jackpota.com',
   description:
-    'Guides, game explainers and news from Jackpota.com — the free-to-play social casino with slots, live dealer games and daily rewards.',
+    'Slot mechanics, jackpot explainers and game guides from Jackpota, the free-to-play social casino.',
   locale: 'en_US',
   logo: '/wp-content/uploads/2025/10/logo.png',
   ogImage: '/wp-content/uploads/2026/01/Jackpota_Banner_Ad.jpg',

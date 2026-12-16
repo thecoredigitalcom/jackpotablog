@@ -16,7 +16,7 @@ const current = pages[page - 1];
 const url = page === 1 ? '/' : `/page/${page}/`;
 const title = page === 1 ? SITE.title : `${SITE.title} - Page ${page} of ${pages.length}`;
 ---
-<Base title={title} schema={[collectionSchema(url, title)]}
+<Base title={title} noindex={page > 1} schema={[collectionSchema(url, title)]}
   prev={page > 1 ? (page === 2 ? '/' : `/page/${page - 1}/`) : undefined}
   next={page < pages.length ? `/page/${page + 1}/` : undefined}>
   {page === 1 && <meta slot="head" name="google-site-verification" content="VnU-Q1onk6pjLqyVSA-zpClIoJUO7HVCM7TaHJbPVPk" />}

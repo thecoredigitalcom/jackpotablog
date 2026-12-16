@@ -27,10 +27,11 @@ const p = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const description = p.description || SITE.description;
 const image = new URL(p.image || SITE.ogImage, SITE.url).href;
-const robots =
-  SITE.indexing && !p.noindex
-    ? 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
-    : 'noindex, nofollow';
+const robots = !SITE.indexing
+  ? 'noindex, nofollow'
+  : p.noindex
+    ? 'noindex, follow'
+    : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
 
 const graph = [
   {

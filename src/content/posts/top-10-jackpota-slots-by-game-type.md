@@ -57,7 +57,7 @@ Hold & Win is the biggest group in the lobby, and I don't think that's an accide
   <img src="/wp-content/uploads/2026/12/top-10-slots-02-4-pots-riches-hold-and-win-gameplay.jpg" alt="4 Pots Riches Hold and Win gameplay: a leprechaun wild on the reels, with purple, blue and red pots labeled Multi, Collect and Mystery above a giant crystal pot of gold coins" width="1200" height="720" loading="lazy" />
 </figure>
 
-[4 Pots Riches: Hold and Win](https://www.jackpota.com/games/slots/4-pots-riches-hold-and-win) from Playson heads to an Irish hillside instead. Above the reels sit three colored pots labeled Multi, Collect and Mystery, with a giant crystal pot of gold coins behind them, and a grinning leprechaun shows up on the reels as the wild. Clover coin symbols tie it all together. It's bright, cheerful art that makes sense in about one second.
+[4 Pots Riches: Hold and Win](https://www.jackpota.com/games/slots/4-pots-riches-hold-and-win) from Playson heads to an Irish hillside instead. Above the reels sit three colored pots labeled Multi, Collect and Mystery, with a giant crystal pot of gold coins behind them, and a grinning leprechaun shows up on the reels as the [wild](/wilds-scatters-and-multipliers-a-beginners-guide-to-slot-symbols/). Clover coin symbols tie it all together. It's bright, cheerful art that makes sense in about one second.
 
 ### 3. 3 Super Hot Chillies Hold and Win
 
