@@ -69,7 +69,7 @@ const schema = [
       <div class="prose"><Content /></div>
       {author && author.bio && (
         <section class="author-box">
-          {author.avatar && <img src={author.avatar} alt="" width="64" height="64" loading="lazy" />}
+          {author.avatar && <img src={author.avatar} alt={`Photo of ${author.name}`} width="64" height="64" loading="lazy" />}
           <div><h2><a href={authorUrl(author.slug)} style="text-decoration:none">{author.name}</a></h2><p>{author.bio}</p></div>
         </section>
       )}
