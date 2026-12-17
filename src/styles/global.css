@@ -232,3 +232,36 @@ main.wrap { padding-block: 0 56px; }
   .prose .rv-social { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .prose .rv-soc { padding: 12px; gap: 10px; } .prose .rv-soc svg { width: 32px; height: 32px; padding: 7px; }
 }
+
+/* Podcast episode components (first used in /behind-the-felt-episode-1-inside-a-blackjack-dealers-mind/). Reusable in any post. */
+.prose .pod-player { margin: 1.6em 0 2em; padding: 22px 22px 18px; border-radius: 14px; background: radial-gradient(circle at 100% 0, rgba(251,171,0,.18), transparent 50%), linear-gradient(160deg, #1f1f1f, var(--panel)); box-shadow: inset 0 0 0 1px rgba(251,171,0,.4); }
+.prose .pod-kicker { display: inline-block; padding: 3px 12px; border-radius: 999px; background: #ffcd36; color: #000; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.prose .pod-title { margin: 10px 0 4px; font-size: 22px; font-weight: 500; color: var(--white); line-height: 1.3; }
+.prose .pod-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 14px; color: #a8a8a8; }
+.prose .pod-hosts { display: flex; }
+.prose .pod-hosts img { width: 34px; height: 34px; margin: 0 0 0 -8px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--panel); }
+.prose .pod-hosts img:first-child { margin-left: 0; }
+.prose .pod-player audio { display: block; width: 100%; margin: 16px 0 4px; }
+.prose .pod-chapters { list-style: none; margin: 14px 0 0; padding: 14px 0 0; border-top: 1px solid #333; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; }
+.prose .pod-chapters li { margin: 0; }
+.prose .pod-ch { all: unset; box-sizing: border-box; display: flex; gap: 10px; width: 100%; padding: 6px 8px; border-radius: 6px; cursor: pointer; font-size: 14px; color: var(--text); }
+.prose .pod-ch:hover, .prose .pod-ch:focus-visible { background: #262626; color: var(--white); }
+.prose .pod-ch b { min-width: 40px; color: var(--gold); font-weight: 500; font-variant-numeric: tabular-nums; }
+.prose h2 .pod-ts { all: unset; margin-left: 10px; padding: 2px 9px; border-radius: 999px; background: #262626; color: var(--text); font-size: 13px; font-weight: 400; vertical-align: middle; cursor: pointer; }
+.prose h2 .pod-ts:hover, .prose h2 .pod-ts:focus-visible { background: var(--gold); color: #000; }
+.prose h2 .pod-ts::before { content: '\25B6\00a0'; font-size: 10px; }
+.prose .pod-line { display: grid; grid-template-columns: 40px 1fr; gap: 12px; margin: 14px 0; }
+.prose .pod-line img { width: 40px; height: 40px; margin: 2px 0 0; border-radius: 50%; object-fit: cover; }
+.prose .pod-line p { margin: 0; }
+.prose .pod-line .who { display: block; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 2px; }
+.prose .pod-line.sydney .who { color: #ffcd36; }
+.prose .pod-line.max .who { color: #1ee05c; }
+.prose .pod-quote { position: relative; margin: 2em 0; padding: 26px 26px 20px 70px; border-radius: 14px; background: radial-gradient(circle at 0 0, rgba(30,224,92,.14), transparent 55%), var(--panel); box-shadow: inset 0 0 0 1px rgba(30,224,92,.4); }
+.prose .pod-quote.gold { background: radial-gradient(circle at 0 0, rgba(255,205,54,.16), transparent 55%), var(--panel); box-shadow: inset 0 0 0 1px rgba(255,205,54,.45); }
+.prose .pod-quote::before { content: '\201C'; position: absolute; left: 20px; top: 4px; font: 700 72px/1 Georgia, serif; color: #1ee05c; }
+.prose .pod-quote.gold::before { color: #ffcd36; }
+.prose .pod-quote blockquote { margin: 0; padding: 0; border: 0; font-size: 23px; font-weight: 500; line-height: 1.35; color: var(--white); }
+.prose .pod-quote figcaption { margin-top: 10px; font-size: 13px; color: #9a9a9a; }
+.prose .pod-note { margin: 1.6em 0; padding: 16px 18px; border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; background: #161616; font-size: 15px; }
+.prose .pod-note p { margin: 0; }
+@media (max-width: 600px) { .prose .pod-chapters { grid-template-columns: minmax(0, 1fr); } .prose .pod-quote { padding-left: 56px; } .prose .pod-quote blockquote { font-size: 19px; } }
