@@ -17,9 +17,6 @@ export const SITE = {
     href: 'https://www.jackpota.com/register',
     image: '/wp-content/uploads/2026/01/Jackpota_Banner_Ad.jpg',
     alt: 'Jackpota — Get 7,500 free Gold Coins. Open a free account now.',
-    // Banner shown after the first row of the homepage grid.
-    banner: '/wp-content/uploads/2026/12/home-banner-7500-gold-coins.jpg',
-    bannerAlt: '7,500 free Gold Coins. Open a free account now and claim yours. Join Now!',
   },
 };
 
