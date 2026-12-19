@@ -115,7 +115,7 @@ To pin a post, add `featured: true` to its front matter. To unpin it, remove the
 
 ## Settings
 
-`src/site.ts` holds the site name, header/footer links and the promo (homepage banner and sidebar on category and author pages).
+`src/site.ts` holds the site name, header/footer links and the promo link.
 
 ## Search engine indexing
 

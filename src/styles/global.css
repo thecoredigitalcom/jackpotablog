@@ -374,3 +374,12 @@ main.wrap { padding-block: 0 56px; }
   .gc-flare { left: auto; right: -40px; top: -40px; }
 }
 @media (max-width: 600px) { .gc-wrap { margin: 32px 0; } }
+
+/* Category + author pages */
+.page-head { padding-top: 48px; max-width: 760px; }
+.page-head h1 { color: var(--white); font-size: clamp(30px, 4vw, 42px); line-height: 1.15; margin: 0 0 10px; }
+.page-head p { margin: 0; font-size: 17px; line-height: 1.6; color: #b4b4b4; }
+.page-head-author { display: flex; gap: 22px; align-items: flex-start; max-width: 860px; }
+.page-head-author img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex: none; }
+.list-head-archive { margin: 32px 0 28px; }
+@media (max-width: 600px) { .page-head { padding-top: 28px; } .page-head-author img { width: 64px; height: 64px; } }

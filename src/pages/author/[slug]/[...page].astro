@@ -17,5 +17,5 @@ const { a, pg } = Astro.props;
 const person = { '@type': 'Person', name: a.name, url: new URL(authorUrl(a.slug), SITE.url).href, description: a.bio || undefined, image: a.avatar ? new URL(a.avatar, SITE.url).href : undefined };
 ---
 <ArchivePage name={a.name} heading={a.name} intro={a.bio} base={authorUrl(a.slug)}
-  page={pg.page} pages={pg.pages} posts={pg.items}
+  page={pg.page} pages={pg.pages} posts={pg.items} avatar={a.avatar}
   seoTitle={`${a.name}, Author at Jackpota Blog`} description={a.bio?.slice(0, 155)} extraSchema={[person]} />

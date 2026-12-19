@@ -1,25 +1,32 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostGrid from './PostGrid.astro';
-import Sidebar from './Sidebar.astro';
 import Pagination from './Pagination.astro';
+import CategoryChips from './CategoryChips.astro';
+import PromoBanner from './PromoBanner.astro';
 import { crumbSchema, collectionSchema } from '../lib/listing';
 import type { Post } from '../lib/data';
-interface Props { name: string; heading: string; intro?: string; base: string; page: number; pages: number; posts: Post[]; seoTitle: string; description?: string; extraSchema?: Record<string, unknown>[] }
+interface Props { name: string; heading: string; intro?: string; base: string; page: number; pages: number; posts: Post[]; seoTitle: string; description?: string; extraSchema?: Record<string, unknown>[]; current?: string; avatar?: string }
 const p = Astro.props;
 const url = p.page === 1 ? p.base : `${p.base}page/${p.page}/`;
 const title = p.page === 1 ? p.seoTitle : `${p.seoTitle.replace(/ \| Jackpota Blog$/, '')} - Page ${p.page} of ${p.pages} | Jackpota Blog`;
+const firstRow = p.posts.slice(0, 3);
+const more = p.posts.slice(3);
 ---
 <Base title={title} description={p.description}
   schema={[collectionSchema(url, title), crumbSchema([{ name: 'Home', url: '/' }, { name: p.name, url: p.base }]), ...(p.extraSchema || [])]}
   prev={p.page > 1 ? (p.page === 2 ? p.base : `${p.base}page/${p.page - 1}/`) : undefined}
   next={p.page < p.pages ? `${p.base}page/${p.page + 1}/` : undefined}>
-  <div class="page-head"><h1>{p.heading}</h1>{p.intro && <p set:html={p.intro} />}</div>
-  <div class="layout" style="margin-top:24px">
+  <div class={`page-head${p.avatar ? ' page-head-author' : ''}`}>
+    {p.avatar && <img src={p.avatar} alt={`Photo of ${p.name}`} width="88" height="88" />}
     <div>
-      <PostGrid posts={p.posts} />
-      <Pagination page={p.page} pages={p.pages} base={p.base} />
+      <h1>{p.page === 1 ? p.heading : `${p.heading} – Page ${p.page}`}</h1>
+      {p.intro && <p set:html={p.intro} />}
     </div>
-    <Sidebar heading="Trending" />
   </div>
+  <div class="list-head list-head-archive"><CategoryChips current={p.current} /></div>
+  <PostGrid posts={firstRow} />
+  {more.length > 0 && <PromoBanner />}
+  {more.length > 0 && <PostGrid posts={more} />}
+  <Pagination page={p.page} pages={p.pages} base={p.base} />
 </Base>

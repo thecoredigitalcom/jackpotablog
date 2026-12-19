@@ -16,6 +16,6 @@ export async function getStaticPaths() {
 const { cat, pg } = Astro.props;
 ---
 <ArchivePage name={cat.name} heading={cat.name} intro={cat.description} base={categoryUrl(cat.slug)}
-  page={pg.page} pages={pg.pages} posts={pg.items}
+  page={pg.page} pages={pg.pages} posts={pg.items} current={cat.slug}
   seoTitle={`${cat.name} Articles | Jackpota Blog`}
   description={`${cat.name} guides and articles from the official Jackpota blog.`} />
