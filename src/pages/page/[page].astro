@@ -1,9 +1,9 @@
 ---
 import HomePage from '../../components/HomePage.astro';
 import { SITE } from '../../site';
-import { getPosts, paginate } from '../../lib/data';
+import { getPosts, paginate, homeFeed } from '../../lib/data';
 export async function getStaticPaths() {
-  const pages = paginate(await getPosts(), SITE.postsPerPage);
+  const pages = paginate(homeFeed(await getPosts()).rest, SITE.postsPerPage);
   return pages.slice(1).map((p) => ({ params: { page: String(p.page) } }));
 }
 ---

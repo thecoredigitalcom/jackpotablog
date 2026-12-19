@@ -1,7 +1,6 @@
 ---
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import Sidebar from '../components/Sidebar.astro';
 import PostGrid from '../components/PostGrid.astro';
 import { SITE } from '../site';
 import { getPosts, getAuthor, getCategory, categoryUrl, authorUrl, postUrl, readingMinutes, fmtDate, type Post } from '../lib/data';
@@ -51,35 +50,38 @@ const schema = [
 <Base title={d.seo.title || `${d.title} | Jackpota Blog`} description={d.seo.description || d.excerpt}
   image={d.image?.src} imageWidth={d.image?.width} imageHeight={d.image?.height}
   type="article" published={d.date} modified={d.modified} authorName={author?.name} schema={schema}>
-  <nav class="crumbs" aria-label="Breadcrumb">
+  <nav class="crumbs post-crumbs" aria-label="Breadcrumb">
     {crumbs.slice(0, -1).map((c) => <><a href={c.url}>{c.name}</a> › </>)}<span>{d.title}</span>
   </nav>
-  <div class="layout">
-    <article>
-      <header class="post-head">
-        <h1>{d.title}</h1>
-        {d.image && <img class="post-hero" src={d.image.src} alt={d.image.alt} width={d.image.width} height={d.image.height} fetchpriority="high" />}
-        <div class="byline">
-          {author && <span>By <a href={authorUrl(author.slug)}>{author.name}</a></span>}
-          <time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time>
-          {cat && <a href={categoryUrl(cat.slug)}>{cat.name}</a>}
-          <span>{readingMinutes(post.body)} min read</span>
+  <article class="post">
+    <header class="post-head">
+      {cat && <a class="kicker kicker-gold" href={categoryUrl(cat.slug)}>{cat.name}</a>}
+      <h1>{d.title}</h1>
+      <div class="byline">
+        {author?.avatar && <img src={author.avatar} alt="" width="44" height="44" />}
+        <div>
+          {author && <a class="byline-name" href={authorUrl(author.slug)}>{author.name}</a>}
+          <div class="byline-meta">
+            <time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time>
+            {d.modified && fmtDate(d.modified) !== fmtDate(d.date) && <> · Updated <time datetime={d.modified.toISOString()}>{fmtDate(d.modified)}</time></>}
+            {' · '}{readingMinutes(post.body)} min read
+          </div>
         </div>
-      </header>
-      <div class="prose"><Content /></div>
-      {author && author.bio && (
-        <section class="author-box">
-          {author.avatar && <img src={author.avatar} alt={`Photo of ${author.name}`} width="64" height="64" loading="lazy" />}
-          <div><h2><a href={authorUrl(author.slug)} style="text-decoration:none">{author.name}</a></h2><p>{author.bio}</p></div>
-        </section>
-      )}
-      {related.length > 0 && (
-        <section class="related">
-          <h2 class="section-title">Related Articles</h2>
-          <PostGrid posts={related} />
-        </section>
-      )}
-    </article>
-    <Sidebar />
-  </div>
+      </div>
+    </header>
+    {d.image && <img class="post-hero" src={d.image.src} alt={d.image.alt} width={d.image.width} height={d.image.height} fetchpriority="high" />}
+    <div class="prose"><Content /></div>
+    {author && author.bio && (
+      <section class="author-box">
+        {author.avatar && <img src={author.avatar} alt={`Photo of ${author.name}`} width="64" height="64" loading="lazy" />}
+        <div><h2><a href={authorUrl(author.slug)} style="text-decoration:none">{author.name}</a></h2><p>{author.bio}</p></div>
+      </section>
+    )}
+  </article>
+  {related.length > 0 && (
+    <section class="related">
+      <div class="list-head"><h2>Keep reading</h2></div>
+      <PostGrid posts={related} />
+    </section>
+  )}
 </Base>

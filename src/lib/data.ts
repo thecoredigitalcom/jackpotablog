@@ -21,6 +21,15 @@ export function carouselPosts(posts: Post[], count = 5): Post[] {
   return [...featured, ...rest].slice(0, count);
 }
 
+/**
+ * Homepage: one featured post on top (newest `featured: true` post, else the newest post),
+ * and every other post in the grid below, so the featured post is not repeated.
+ */
+export function homeFeed(posts: Post[]): { hero: Post | undefined; rest: Post[] } {
+  const hero = carouselPosts(posts, 1)[0];
+  return { hero, rest: posts.filter((p) => p !== hero) };
+}
+
 export const postUrl = (p: Post) => `/${p.id}/`;
 export const getCategory = (slug: string) => categories.find((c) => c.slug === slug);
 export const getAuthor = (slug: string) => authors.find((a) => a.slug === slug);

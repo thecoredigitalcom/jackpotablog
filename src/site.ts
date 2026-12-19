@@ -10,8 +10,6 @@ export const SITE = {
   locale: 'en_US',
   logo: '/wp-content/uploads/2025/10/logo.png',
   ogImage: '/wp-content/uploads/2026/01/Jackpota_Banner_Ad.jpg',
-  // Homepage carousel size. Posts with `featured: true` come first, newest posts fill the rest.
-  carouselCount: 5,
   postsPerPage: 9,
   // Indexed by search engines. Set INDEXING=false in the build env to noindex a build.
   indexing: import.meta.env.INDEXING !== 'false',
@@ -19,6 +17,10 @@ export const SITE = {
     href: 'https://www.jackpota.com/register',
     image: '/wp-content/uploads/2026/01/Jackpota_Banner_Ad.jpg',
     alt: 'Jackpota — Get 7,500 free Gold Coins. Open a free account now.',
+    // Slim text banner shown after the first row of the homepage grid.
+    title: 'Get 7,500 free Gold Coins',
+    text: 'Open a free account now.',
+    cta: 'Join Now',
   },
 };
 

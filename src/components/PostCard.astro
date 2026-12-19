@@ -1,13 +1,17 @@
 ---
-import { postUrl, type Post } from '../lib/data';
+import { postUrl, getCategory, type Post } from '../lib/data';
 interface Props { post: Post; eager?: boolean }
 const { post, eager } = Astro.props;
 const img = post.data.image;
+const cat = getCategory(post.data.categories[0] ?? '');
 ---
 <article class="card">
   <a href={postUrl(post)} class="card-link">
     {img && <img src={img.src} alt={img.alt} width={img.width} height={img.height} loading={eager ? 'eager' : 'lazy'} decoding="async" />}
-    <h3>{post.data.title}</h3>
+    <div class="card-body">
+      {cat && cat.slug !== 'uncategorized' && <span class="kicker">{cat.name}</span>}
+      <h3>{post.data.title}</h3>
+    </div>
   </a>
   {post.data.excerpt && <p>{post.data.excerpt.replace(/[.…\s]+$/, "")}…</p>}
 </article>

@@ -46,7 +46,7 @@ The same featured image is cropped differently in each place it appears (`object
 | Where | Crop |
 | --- | --- |
 | Post cards (homepage, categories, related posts) | 3:2 |
-| Homepage hero | 16:8.5 |
+| Homepage featured post | 1408:768 |
 | Sidebar "Featured" thumbnails | 1:1 (64px) |
 
 So for every new featured image:
@@ -107,18 +107,15 @@ Never use Google Images results, fan art, other casinos' creative or anything wi
 
 Posts are published by Jackpota, so write in **first person**: "we," "our games," "our YouTube channel." Don't refer to Jackpota in the third person, and don't cite third-party news sites as the source for Jackpota's own campaigns. Write in the assigned author persona's voice (see the jackpota-blog-writing skill).
 
-## Homepage carousel
+## Homepage
 
-The top of the homepage is a carousel that **always shows 5 posts**:
+The top of the homepage shows **one featured post**: the newest post with `featured: true` in its front matter, or the newest post if none is featured. It is not repeated in the grid below. Under it come category links, the latest articles, and one slim promo banner after the first row (text in `SITE.promo` in `src/site.ts`). The logic is `homeFeed()` in `src/lib/data.ts`.
 
-1. Posts with `featured: true` in their front matter come first, newest first.
-2. The newest non-featured posts fill the remaining slots.
-
-To pin a post, add `featured: true` to its front matter. To unpin it, remove the line. If more than 5 posts are featured, only the 5 newest featured posts show. The count lives in `src/site.ts` (`carouselCount`), and the logic is `carouselPosts()` in `src/lib/data.ts`.
+To pin a post, add `featured: true` to its front matter. To unpin it, remove the line.
 
 ## Settings
 
-`src/site.ts` holds the site name, carousel size, header/footer links and sidebar promo.
+`src/site.ts` holds the site name, header/footer links and the promo (homepage banner and sidebar on category and author pages).
 
 ## Search engine indexing
 

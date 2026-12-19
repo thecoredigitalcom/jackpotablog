@@ -1,33 +1,35 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostGrid from './PostGrid.astro';
-import Sidebar from './Sidebar.astro';
 import Pagination from './Pagination.astro';
+import Featured from './Featured.astro';
+import CategoryChips from './CategoryChips.astro';
+import PromoBanner from './PromoBanner.astro';
 import { SITE } from '../site';
-import { getPosts, paginate, carouselPosts } from '../lib/data';
-import Carousel from './Carousel.astro';
+import { getPosts, paginate, homeFeed } from '../lib/data';
 import { collectionSchema } from '../lib/listing';
 interface Props { page: number }
 const { page } = Astro.props;
-const posts = await getPosts();
-const slides = carouselPosts(posts, SITE.carouselCount);
-const pages = paginate(posts, SITE.postsPerPage);
+const { hero, rest } = homeFeed(await getPosts());
+const pages = paginate(rest, SITE.postsPerPage);
 const current = pages[page - 1];
 const url = page === 1 ? '/' : `/page/${page}/`;
 const title = page === 1 ? SITE.title : `${SITE.title} - Page ${page} of ${pages.length}`;
+const firstRow = page === 1 ? current.items.slice(0, 3) : current.items;
+const more = page === 1 ? current.items.slice(3) : [];
 ---
 <Base title={title} noindex={page > 1} schema={[collectionSchema(url, title)]}
   prev={page > 1 ? (page === 2 ? '/' : `/page/${page - 1}/`) : undefined}
   next={page < pages.length ? `/page/${page + 1}/` : undefined}>
   {page === 1 && <meta slot="head" name="google-site-verification" content="VnU-Q1onk6pjLqyVSA-zpClIoJUO7HVCM7TaHJbPVPk" />}
-  <div class="layout">
-    <div>
-      {page === 1 && <h1 class="skip">{SITE.title}</h1>}
-      {page === 1 && slides.length > 0 && <Carousel posts={slides} />}
-      <h2 class="section-title">{page === 1 ? 'All Articles' : `All Articles – Page ${page}`}</h2>
-      <PostGrid posts={current.items} />
-      <Pagination page={page} pages={pages.length} base="/" />
-    </div>
-    <Sidebar />
+  {page === 1 && <h1 class="skip">{SITE.title}</h1>}
+  {page === 1 && hero && <Featured post={hero} />}
+  <div class="list-head">
+    <h2>{page === 1 ? 'Latest articles' : `Latest articles – Page ${page}`}</h2>
+    <CategoryChips />
   </div>
+  <PostGrid posts={firstRow} />
+  {page === 1 && <PromoBanner />}
+  {more.length > 0 && <div class="grid-more"><PostGrid posts={more} /></div>}
+  <Pagination page={page} pages={pages.length} base="/" />
 </Base>

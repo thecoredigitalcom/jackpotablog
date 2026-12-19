@@ -1,0 +1,9 @@
+---
+import { getPosts, allCategories, categoryUrl } from '../lib/data';
+const posts = await getPosts();
+const cats = allCategories.filter((c) => c.slug !== 'uncategorized' && posts.some((p) => p.data.categories.includes(c.slug)));
+---
+<nav class="cat-chips" aria-label="Categories">
+  <a href="/" aria-current="page">All</a>
+  {cats.map((c) => <a href={categoryUrl(c.slug)}>{c.name}</a>)}
+</nav>

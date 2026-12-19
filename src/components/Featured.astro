@@ -1,0 +1,20 @@
+---
+import { postUrl, getCategory, getAuthor, readingMinutes, type Post } from '../lib/data';
+interface Props { post: Post }
+const { post } = Astro.props;
+const d = post.data;
+const cat = getCategory(d.categories[0] ?? '');
+const author = getAuthor(d.author);
+---
+<section class="feature" aria-label="Featured article">
+  <a class="feature-media" href={postUrl(post)} tabindex="-1" aria-hidden="true">
+    {d.image && <img src={d.image.src} alt="" width={d.image.width} height={d.image.height} loading="eager" fetchpriority="high" decoding="async" />}
+  </a>
+  <div class="feature-body">
+    {cat && <span class="kicker kicker-gold">{cat.name}</span>}
+    <h2><a href={postUrl(post)}>{d.title}</a></h2>
+    {d.excerpt && <p>{d.excerpt.replace(/[.…\s]+$/, '')}.</p>}
+    <div class="meta">{[author?.name, `${readingMinutes(post.body)} min read`].filter(Boolean).join(' · ')}</div>
+    <a class="read-more" href={postUrl(post)}>Read article <span aria-hidden="true">→</span></a>
+  </div>
+</section>
