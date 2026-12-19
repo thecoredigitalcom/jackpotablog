@@ -109,7 +109,7 @@ Posts are published by Jackpota, so write in **first person**: "we," "our games,
 
 ## Homepage
 
-The top of the homepage shows **one featured post**: the newest post with `featured: true` in its front matter, or the newest post if none is featured. It is not repeated in the grid below. Under it come category links, the latest articles, and one slim promo banner after the first row (text in `SITE.promo` in `src/site.ts`). The logic is `homeFeed()` in `src/lib/data.ts`.
+The top of the homepage shows **one featured post**: the newest post with `featured: true` in its front matter, or the newest post if none is featured. It is not repeated in the grid below. Under it come category links, the latest articles, and one promo banner image after the first row (`SITE.promo.banner` in `src/site.ts`). The logic is `homeFeed()` in `src/lib/data.ts`.
 
 To pin a post, add `featured: true` to its front matter. To unpin it, remove the line.
 

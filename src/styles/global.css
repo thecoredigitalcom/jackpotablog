@@ -302,11 +302,6 @@ main.wrap { padding-block: 0 56px; }
 .card h3 { margin: 0; font-size: 19px; line-height: 1.3; }
 .card p { font-size: 15px; line-height: 1.55; color: #9a9a9a; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
-/* Promo strip */
-.promo-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin: 48px 0; padding: 24px 32px; border-radius: 14px; background: var(--panel); border: 1px solid #262626; }
-.promo-title { margin: 0; color: var(--white); font-size: 21px; font-weight: 500; }
-.promo-text { margin: 2px 0 0; font-size: 15px; color: #9a9a9a; }
-.promo-strip .btn { padding: 11px 26px; font-size: 15px; }
 
 /* Article: one centered column, no sidebar */
 .post-crumbs { max-width: 760px; margin-inline: auto; }
@@ -335,7 +330,9 @@ main.wrap { padding-block: 0 56px; }
   .card-body { margin: 0; gap: 6px; }
   .card h3 { font-size: 16px; }
   .card p { display: none; }
-  .promo-strip { padding: 20px; margin: 32px 0; }
-  .promo-strip .btn { width: 100%; text-align: center; }
   .post .prose { font-size: 16px; }
 }
+.promo-banner { margin: 48px 0; display: flex; justify-content: center; }
+.promo-banner a { display: block; width: 100%; max-width: 765px; border-radius: 14px; overflow: hidden; }
+.promo-banner img { width: 100%; }
+@media (max-width: 600px) { .promo-banner { margin: 32px 0; } }

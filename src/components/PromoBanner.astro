@@ -1,10 +1,8 @@
 ---
 import { SITE } from '../site';
 ---
-<aside class="promo-strip" aria-label="Join Jackpota">
-  <div>
-    <p class="promo-title">{SITE.promo.title}</p>
-    <p class="promo-text">{SITE.promo.text}</p>
-  </div>
-  <a class="btn btn-gold" href={SITE.promo.href}>{SITE.promo.cta}</a>
+<aside class="promo-banner" aria-label="Join Jackpota">
+  <a href={SITE.promo.href}>
+    <img src={SITE.promo.banner} alt={SITE.promo.bannerAlt} width="765" height="319" loading="lazy" decoding="async" />
+  </a>
 </aside>
