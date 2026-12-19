@@ -34,6 +34,7 @@ export const NAV = [
 export const FOOTER = {
   about: [
     { label: 'About Jackpota.com', href: 'https://www.jackpota.com/about' },
+    { label: 'Official Blog', href: '/' },
     { label: 'Terms of Service', href: 'https://www.jackpota.com/terms-of-service' },
     { label: 'Player Safety', href: 'https://www.jackpota.com/player-safety' },
     { label: 'Privacy Policy', href: 'https://www.jackpota.com/privacy' },
