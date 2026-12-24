@@ -48,7 +48,6 @@ export const FOOTER = {
     { label: 'Facebook', href: 'https://www.facebook.com/jackpotadotcom' },
     { label: 'Instagram', href: 'https://www.instagram.com/jackpotacom/' },
     { label: 'X', href: 'https://twitter.com/jackpotacom' },
-    { label: 'TikTok', href: 'https://www.tiktok.com/@jackpotacom' },
     { label: 'Discord', href: 'https://discord.gg/4MFxGgp3Fc' },
     { label: 'YouTube', href: 'https://www.youtube.com/@Jackpotacom' },
   ],
