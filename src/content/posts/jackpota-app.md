@@ -15,11 +15,11 @@ seo:
 draft: false
 ---
 
-Our app is Jackpota on your iPhone: the same free-to-play social casino, shaped for a phone screen. It's free to download and [free to play](/are-social-casino-games-really-free-to-play/), no purchase necessary, and no real money is involved at any point. Below is a plain walk-through of what it is, how to get it, what you'll see when you open it, and how tournaments let you play alongside other people instead of on your own.
+Our app is Jackpota on your iPhone: the same free-to-play social casino, shaped for a phone screen. It's free to download and [free to play](/are-social-casino-games-really-free-to-play/), no purchase necessary. Spending money is optional, and you don't need to do it to enjoy the app. Below is a plain walk-through of what it is, how to get it, what you'll see when you open it, and how tournaments let you play alongside other people instead of on your own.
 
 ## What the Jackpota app is
 
-The Jackpota app is a free-to-play social casino app for iPhone where you play casino-style games, like slots, purely for entertainment. Play runs on Gold Coins, our virtual play currency. Gold Coins have no cash value; they exist only to play games inside Jackpota.
+The Jackpota app is a free-to-play social casino app for iPhone where you play casino-style games, like slots, purely for entertainment. You can play for free with Gold Coins, our virtual play currency. Gold Coins have no cash value; they exist only to play games inside Jackpota.
 
 That's the whole idea. There's nothing to cash out, so a session is closer to playing a mobile game than visiting a casino. You open it when you feel like it and close it when you're done.
 
