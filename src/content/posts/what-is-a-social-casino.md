@@ -34,6 +34,7 @@ next:
   text: "Curious what the games look like?"
   label: "Browse our games"
   href: "https://www.jackpota.com/games/slots"
+# HOLD: do not publish. Waiting for Noah's approval.
 draft: true
 ---
 
