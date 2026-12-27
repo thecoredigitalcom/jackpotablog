@@ -54,7 +54,7 @@ We also run separate promotional play that can involve prizes. It has its own ru
 
 ## How far do 7,500 free coins go?
 
-This is the question most "it's free" articles skip, so we worked it out.
+"Free" doesn't tell you how long free lasts, so we worked it out.
 
 On December 27, 2026, we checked the minimum spin on 2,350 slots in our lobby. The middle value was **75 Gold Coins**, and four in five slots let you spin for 100 or less.
 
@@ -75,7 +75,7 @@ That's enough to try several games and see what you like. It isn't unlimited pla
 
 ## When coin packages come in
 
-Running out of coins is the moment most people are likely to think about buying. You have three choices: stop, wait for your next daily login, or buy a package.
+When your coins run out, you have three choices: stop, wait for your next daily login, or buy a package.
 
 If you're considering a package, three things matter:
 
