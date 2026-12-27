@@ -383,3 +383,11 @@ main.wrap { padding-block: 0 56px; }
 .page-head-author img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex: none; }
 .list-head-archive { margin: 32px 0 28px; }
 @media (max-width: 600px) { .page-head { padding-top: 28px; } .page-head-author img { width: 64px; height: 64px; } }
+
+/* Promo code box with copy button (first used in /jackpota-promo-code/) */
+.prose .promo-code { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6px 18px; margin: 1.6em 0; padding: 22px 24px; border-radius: 14px; border: 2px dashed var(--gold); background: var(--panel); }
+.prose .promo-code .k { grid-column: 1 / -1; font-size: 14px; }
+.prose .promo-code .v { font-size: 34px; line-height: 1.1; letter-spacing: .04em; color: var(--gold); }
+.prose .promo-code .s { grid-column: 1 / -1; font-size: 14px; margin-top: 6px; }
+.prose .promo-code button { border: 0; font: inherit; font-weight: 500; cursor: pointer; min-width: 128px; }
+@media (max-width: 480px) { .prose .promo-code { grid-template-columns: 1fr; } .prose .promo-code .v { font-size: 30px; } }
