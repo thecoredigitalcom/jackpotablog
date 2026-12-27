@@ -100,7 +100,7 @@ If your welcome coins haven't arrived, our [Help Center](https://support.jackpot
 
 ## Quick answers
 
-**Do I need a promo code to join Jackpota?** The offers are the same without it.
+**Do I need a promo code to join Jackpota?** The field is optional.
 
 **Do free Gold Coins expire?** Yes, after 60 days without activity on your account.
 
