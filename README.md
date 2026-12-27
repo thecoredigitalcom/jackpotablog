@@ -103,6 +103,15 @@ Never use Google Images results, fan art, other casinos' creative or anything wi
 
 **9. Get approval before publishing.** Share the post title, a 2–3 line summary and the image, and publish only after an OK.
 
+## Guide template (optional front matter)
+- `takeaways:` list of 3-4 short points, shown in a box at the top.
+- `faq:` list of `q` / `a`, shown at the end. Only real reader questions.
+- `next:` one next step with `text`, `label` and `href`.
+- `toc: false` hides the contents list (it appears by itself on posts with 4+ sections).
+- Text in these fields may contain inline HTML links.
+- Preview drafts locally with `SHOW_DRAFTS=true npm run build`. Never set it on the live build.
+- Page links are rewritten to https://blogs.jackpota.com at build time (`src/integrations/absolute-links.mjs`).
+
 ## Voice
 
 Posts are published by Jackpota, so write in **first person**: "we," "our games," "our YouTube channel." Don't refer to Jackpota in the third person, and don't cite third-party news sites as the source for Jackpota's own campaigns. Write in the assigned author persona's voice (see the jackpota-blog-writing skill).

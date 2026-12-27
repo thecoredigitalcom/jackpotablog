@@ -13,6 +13,7 @@ seo:
   title: "Behind the Felt Ep. 1: What I Learned From a Blackjack Dealer | Jackpota Blog"
   description: "Sydney Alexander recaps episode 1 of Behind the Felt with former dealer Max Konstantin: dealer school, the dealer's fixed rules and the hot table myth."
 featured: true
+toc: false
 ---
 
 After years of working closely with players, I've noticed that the questions people ask about table games are rarely about the rules. They're about the dealer. Why does the dealer hit on that? Is this table cold tonight? Am I allowed to say "hit," or do I have to tap?

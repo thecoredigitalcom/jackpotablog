@@ -18,6 +18,11 @@ const posts = defineCollection({
     seo: z.object({ title: z.string().optional(), description: z.string().optional() }).default({}),
     draft: z.boolean().default(false),
     featured: z.boolean().default(false),
+    // Guide template (all optional). Text may contain inline HTML such as links.
+    takeaways: z.array(z.string()).default([]),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    next: z.object({ text: z.string(), label: z.string(), href: z.string() }).optional(),
+    toc: z.boolean().default(true),
     wpId: z.number().optional(),
     schema: z
       .object({

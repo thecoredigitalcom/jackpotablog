@@ -1,0 +1,11 @@
+---
+interface Props { items: { slug: string; text: string }[] }
+---
+<details class="toc" open>
+  <summary>On this page</summary>
+  <ol>{Astro.props.items.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+</details>
+<script is:inline>
+  // Start collapsed on phones so the article itself comes first.
+  if (window.matchMedia('(max-width: 600px)').matches) document.querySelector('.toc')?.removeAttribute('open');
+</script>

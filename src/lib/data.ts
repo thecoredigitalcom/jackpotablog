@@ -7,7 +7,8 @@ export type Category = (typeof categories)[number];
 export type Author = (typeof authors)[number];
 
 export async function getPosts(): Promise<Post[]> {
-  const all = await getCollection('posts', (p) => !p.data.draft);
+  // SHOW_DRAFTS=true previews drafts locally. Never set it on the live build.
+  const all = await getCollection('posts', (p) => !p.data.draft || process.env.SHOW_DRAFTS === 'true');
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
@@ -48,4 +49,11 @@ export function paginate<T>(items: T[], perPage: number) {
   return Array.from({ length: pages }, (_, i) => ({ page: i + 1, pages, items: items.slice(i * perPage, (i + 1) * perPage) }));
 }
 
+export const fmtShort = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+/** Card line: "Nov 16, 2026 · 6 min read", or "Updated …" when the post was revised later. */
+export const cardMeta = (p: Post) => {
+  const { date, modified } = p.data;
+  const when = modified && fmtShort(modified) !== fmtShort(date) ? `Updated ${fmtShort(modified)}` : fmtShort(date);
+  return `${when} · ${readingMinutes(p.body)} min read`;
+};
 export const fmtDate = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });

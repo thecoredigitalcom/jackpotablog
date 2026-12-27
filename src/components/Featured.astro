@@ -1,5 +1,5 @@
 ---
-import { postUrl, getCategory, getAuthor, readingMinutes, type Post } from '../lib/data';
+import { postUrl, getCategory, getAuthor, cardMeta, type Post } from '../lib/data';
 interface Props { post: Post }
 const { post } = Astro.props;
 const d = post.data;
@@ -14,7 +14,7 @@ const author = getAuthor(d.author);
     {cat && <span class="kicker kicker-gold">{cat.name}</span>}
     <h2><a href={postUrl(post)}>{d.title}</a></h2>
     {d.excerpt && <p>{d.excerpt.replace(/[.…\s]+$/, '')}.</p>}
-    <div class="meta">{[author?.name, `${readingMinutes(post.body)} min read`].filter(Boolean).join(' · ')}</div>
+    <div class="meta">{[author?.name, cardMeta(post)].filter(Boolean).join(' · ')}</div>
     <a class="read-more" href={postUrl(post)}>Read article <span aria-hidden="true">→</span></a>
   </div>
 </section>

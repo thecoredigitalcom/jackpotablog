@@ -2,6 +2,9 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostGrid from '../components/PostGrid.astro';
+import Takeaways from '../components/Takeaways.astro';
+import Toc from '../components/Toc.astro';
+import Faq from '../components/Faq.astro';
 import { SITE } from '../site';
 import { getPosts, getAuthor, getCategory, categoryUrl, authorUrl, postUrl, readingMinutes, fmtDate, type Post } from '../lib/data';
 import { crumbSchema } from '../lib/listing';
@@ -11,8 +14,10 @@ export async function getStaticPaths() {
   return posts.map((post) => ({ params: { slug: post.id }, props: { post, posts } }));
 }
 const { post, posts } = Astro.props as { post: Post; posts: Post[] };
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 const d = post.data;
+const tocItems = [...headings.filter((h) => h.depth === 2), ...(d.faq.length ? [{ slug: 'faq', text: 'Frequently asked questions' }] : [])];
+const showToc = d.toc && tocItems.length >= 4;
 const author = getAuthor(d.author);
 const cat = getCategory(d.categories[0] || '');
 const url = new URL(postUrl(post), SITE.url).href;
@@ -70,7 +75,13 @@ const schema = [
       </div>
     </header>
     {d.image && <img class="post-hero" src={d.image.src} alt={d.image.alt} width={d.image.width} height={d.image.height} fetchpriority="high" />}
-    <div class="prose"><Content /></div>
+    <div class="prose">
+      {d.takeaways.length > 0 && <Takeaways items={d.takeaways} />}
+      {showToc && <Toc items={tocItems} />}
+      <Content />
+      {d.faq.length > 0 && <Faq items={d.faq} />}
+      {d.next && <p class="next-step"><span>{d.next.text}</span> <a href={d.next.href}>{d.next.label} <span aria-hidden="true">→</span></a></p>}
+    </div>
     {author && author.bio && (
       <section class="author-box">
         {author.avatar && <img src={author.avatar} alt={`Photo of ${author.name}`} width="64" height="64" loading="lazy" />}

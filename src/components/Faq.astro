@@ -1,0 +1,9 @@
+---
+interface Props { items: { q: string; a: string }[] }
+---
+<section class="faq">
+  <h2 id="faq">Frequently asked questions</h2>
+  {Astro.props.items.map((f) => (
+    <div class="faq-item"><h3>{f.q}</h3><p set:html={f.a} /></div>
+  ))}
+</section>

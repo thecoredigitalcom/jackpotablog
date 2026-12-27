@@ -1,0 +1,7 @@
+---
+interface Props { items: string[] }
+---
+<aside class="takeaways" aria-label="Key takeaways">
+  <p class="box-h">Key takeaways</p>
+  <ul>{Astro.props.items.map((t) => <li set:html={t} />)}</ul>
+</aside>
