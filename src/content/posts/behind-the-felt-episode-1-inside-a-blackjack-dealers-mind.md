@@ -101,6 +101,8 @@ Max and I closed the episode on a thought I keep coming back to: the dealer foll
 
 The full episode is in the player at the top of this page, with chapters so you can jump straight to any moment. Every chapter heading in this recap has a play button too, if one section caught your eye.
 
+*About this episode: the voices and the conversation in this podcast were generated using AI, based on topics we cover on our blog.*
+
 <script>
 (() => {
   const a = document.getElementById('pod-audio');
