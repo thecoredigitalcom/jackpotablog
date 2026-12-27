@@ -1,7 +1,7 @@
 ---
 title: "What Are Jackpot Slots? Mini, Minor, Major & Grand Explained"
 date: "2026-09-23T04:22:48Z"
-modified: "2026-12-28T07:00:00Z"
+modified: "2026-12-27T09:00:00Z"
 author: "mike-rossi"
 categories: ["slots"]
 excerpt: "A quick guide to Mini, Minor, Major, and Grand jackpot tiers and how they work"

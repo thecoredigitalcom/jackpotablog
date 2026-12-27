@@ -1,7 +1,7 @@
 ---
 title: "Are Social Casino Games Really Free to Play?"
 date: "2026-02-03T11:52:58Z"
-modified: "2026-12-28T07:00:00Z"
+modified: "2026-12-27T09:00:00Z"
 author: "sydney-alexander"
 categories: ["instant-games"]
 excerpt: "Yes. Here's what you play with, what costs nothing, what's optional, and how social casino games differ from real-money gambling."

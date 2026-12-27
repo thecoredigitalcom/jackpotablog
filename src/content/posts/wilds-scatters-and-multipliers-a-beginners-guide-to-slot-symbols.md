@@ -1,7 +1,7 @@
 ---
 title: "Wild and Scatter Symbols Explained: A Beginner’s Guide to Slot Symbols"
 date: "2026-09-01T07:08:01Z"
-modified: "2026-12-28T07:00:00Z"
+modified: "2026-12-27T09:00:00Z"
 author: "mike-rossi"
 categories: ["slots"]
 excerpt: "What wilds, scatters, multipliers and other special symbols do on the reels, and why each game's paytable has the final word"
