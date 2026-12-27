@@ -39,6 +39,9 @@ See the main README's featured image rules for size and safe area.
 | Progressive Jackpot Slots: How One Jackpot Is Shared Across Many Games | Crowned gorilla (`char-chonky-kong.png`) behind a gold JACKPOT marquee sign, with a stack of game tiles (green glow); tile badge and cut edges hidden behind coins | Chonky Kong: Hold & Win game tile on jackpota.com |
 | Jackpota Review: What the Community Has to Say | No character; five glossy gold stars over three review speech bubbles quoting real player reviews (purple glow) | Built in HTML/CSS from brand-kit coins and logo |
 | Jackpota Promo Code 2027: How to Use JACKPOTA27 and What You Get | No character; a golden ticket carrying the code JACKPOTA27, with brand-kit coins (teal glow) | Built in HTML/SVG from brand-kit coins and logo |
+| What Is a Social Casino? | No character; five game tiles (blackjack, roulette, crash, Cleopatra Wilds, 4 Pots Riches) fanned out (green) | jackpota.com game tiles |
+| How Do Slots Work? | No character; gold and green slot machine with gears (black and gold) | Built in HTML/SVG |
+| Slot Terms Glossary | No character; gold-framed A and Z tiles with term tiles (gold) | Built in HTML/CSS |
 
 Character art from the brand kit's promo banners (owl, wolf, tiger, buffalo, fortune god, cupid, tiki, mariachi and others) can be cut out for future posts. Remove any baked-in badges, text and green SC bills.
 

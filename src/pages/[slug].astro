@@ -16,6 +16,7 @@ export async function getStaticPaths() {
 const { post, posts } = Astro.props as { post: Post; posts: Post[] };
 const { Content, headings } = await render(post);
 const d = post.data;
+const glossary = d.categories.includes('slots') ? (await getPosts()).find((p) => p.id === 'slot-terms-glossary' && p.id !== post.id) : undefined;
 const tocItems = [...headings.filter((h) => h.depth === 2), ...(d.faq.length ? [{ slug: 'faq', text: 'Frequently asked questions' }] : [])];
 const showToc = d.toc && tocItems.length >= 4;
 const author = getAuthor(d.author);
@@ -80,6 +81,7 @@ const schema = [
       {showToc && <Toc items={tocItems} />}
       <Content />
       {d.faq.length > 0 && <Faq items={d.faq} />}
+      {glossary && <p class="gloss-note">New to a term? Look it up in our <a href={postUrl(glossary)}>slot terms glossary</a>.</p>}
       {d.next && <p class="next-step"><span>{d.next.text}</span> <a href={d.next.href}>{d.next.label} <span aria-hidden="true">→</span></a></p>}
     </div>
     {author && author.bio && (

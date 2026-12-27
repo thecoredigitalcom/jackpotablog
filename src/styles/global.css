@@ -439,3 +439,13 @@ main.wrap { padding-block: 0 56px; }
 
 .post .byline { flex-wrap: nowrap; }
 .post .byline img { flex: none; }
+
+/* Numbered step cards */
+.prose .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 1.6em 0; padding: 0; list-style: none; counter-reset: step; }
+.prose .steps-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.prose .steps li { counter-increment: step; margin: 0; padding: 18px 16px; border-radius: 14px; background: var(--panel); box-shadow: inset 0 0 0 1px #2e2e2e; font-size: 14px; line-height: 1.5; }
+.prose .steps li::before { content: counter(step); display: grid; place-items: center; width: 30px; height: 30px; margin-bottom: 10px; border-radius: 50%; background: #ffcd36; color: #111; font-weight: 700; }
+.prose .steps li:last-child::before { background: #1ee05c; }
+.prose .steps b { display: block; margin-bottom: 4px; font-size: 16px; color: var(--white); }
+.prose .gloss-note { margin: 28px 0 0; font-size: 15px; }
+@media (max-width: 600px) { .prose .steps, .prose .steps-4 { grid-template-columns: 1fr; } }
