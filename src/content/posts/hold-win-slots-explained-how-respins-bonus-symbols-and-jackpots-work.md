@@ -1,7 +1,7 @@
 ---
 title: "Hold & Win Slots Explained: How Respins, Bonus Symbols and Jackpots Work"
 date: "2026-09-21T04:29:48Z"
-modified: "2026-11-01T18:00:00Z"
+modified: "2026-12-31T07:00:00Z"
 author: "mike-rossi"
 categories: ["slots"]
 excerpt: "What Hold & Win actually means, how the lock-and-respin feature plays out on screen, and why two games with the same mechanic can feel so different"
@@ -10,8 +10,24 @@ image:
   alt: "Leprechaun from 4 Pots Riches looking over a Hold & Win board with gold coins locked in place"
   width: 1408
   height: 768
+takeaways:
+  - "<strong>In a Hold & Win slot, special symbols lock in place</strong> while the empty positions spin again."
+  - "The feature ends when the respins run out or the game's own end condition is met."
+  - "Jackpots are often paired with Hold & Win, but they're a separate feature."
+  - "About 1 in 4 slots in our lobby is a Hold & Win game."
+faq:
+  - q: "How many respins does Hold & Win give you?"
+    a: "It depends on the game. Many titles start with a small set of respins and reset the count when a new qualifying symbol lands, but each game sets the exact number and reset rule."
+  - q: "Does every Hold & Win game have jackpots?"
+    a: "No. Plenty do, but jackpots are an optional layer. Some games focus on value symbols, collectors or multipliers instead."
+  - q: "Is filling the grid always tied to a Grand jackpot?"
+    a: "No. Some games link a full grid to a specific jackpot or feature, and others don't. The game's own rules decide."
+next:
+  text: "Want to see the feature in action?"
+  label: "Browse Hold & Win games"
+  href: "https://www.jackpota.com/games/slots/hold-and-win"
 seo:
-  title: "Hold & Win Slots Explained: How Respins, Bonus Symbols and Jackpots Work | Jackpota Blog"
+  title: "Hold & Win Slots Explained: Respins and Jackpots | Jackpota Blog"
   description: "Learn how Hold & Win slots work: locked symbols, respins, special symbols and jackpot tiers, with examples from games in our library."
 wpId: 1461
 ---
@@ -32,10 +48,12 @@ Everything else you might see around it (jackpot tiers, multipliers, collectors)
 
 The details change from title to title, but the sequence most games follow looks like this:
 
-1. **Qualifying symbols start the feature.** They stay where they landed.
-2. **The empty positions respin.** The locked symbols don't move.
-3. **New qualifying symbols lock in too.** In many games, each new one also resets the respin counter.
-4. **The feature ends** when the respins run out or when the game's own end condition is met.
+<ol class="steps steps-4">
+<li><b>It starts</b>Enough qualifying symbols land, and they stay where they are.</li>
+<li><b>The rest respins</b>Empty positions spin again. Locked symbols don't move.</li>
+<li><b>More lock in</b>New qualifying symbols join them. Many games also reset the respin counter.</li>
+<li><b>It ends</b>The respins run out, or the game's own end condition is met.</li>
+</ol>
 
 What makes it fun to watch is the board itself. You aren't looking at a fresh set of reels each time. You're looking at the same grid with fewer open spaces and more going on, and that sense of progress is the design doing its job.
 
@@ -65,7 +83,20 @@ The quickest way to tell them apart is to watch the reels.
 
 In a typical free-spin feature, every spin starts over with a new reel layout, even if extras like [wilds or multipliers](/wilds-scatters-and-multipliers-a-beginners-guide-to-slot-symbols/) are active. Hold & Win keeps part of the previous result: locked symbols stay, and only the open spaces spin. Instead of a series of separate spins, you're watching one board develop.
 
+| | Hold & Win | Free-spin feature |
+| --- | --- | --- |
+| **What spins** | Only the empty positions | All the reels, every time |
+| **What carries over** | Every locked symbol | Usually nothing, unless a symbol is sticky |
+| **What you watch** | One board filling up | A series of separate spins |
+| **How it ends** | Respins run out, or the game's end condition is met | The set number of spins is used |
+
 The two can live in the same game, too. Cleopatra Wilds Hold and Win includes both.
+
+## How common are Hold & Win games?
+
+Very. On December 27, 2026, we counted **544 Hold & Win games among the 2,353 slots in our lobby**. That's 23%, or almost one in four, from 44 different studios.
+
+Most of them are recent. Of those 544, 436 joined our lobby in 2025 or 2026, which is 80%. Playson leads the list with 60 games. We looked at why studios keep making them in [Why Hold & Win slots are everywhere](/why-hold-and-win-slots-are-everywhere/).
 
 ## A few Hold & Win games in our library
 
@@ -89,17 +120,6 @@ Once the basic loop is familiar, the differences are what make the category inte
 - whether other features, such as Sticky Wilds or a free-spin round, sit alongside it
 
 So "Hold & Win" tells you how the feature behaves. The rest of the game's design tells you what happens around it, and the paytable is where each game spells that out.
-
-## Frequently asked questions
-
-**How many respins does Hold & Win give you?**
-It depends on the game. Many titles start the feature with a small set of respins and reset the count when a new qualifying symbol lands, but the exact number and reset rule are set by each game.
-
-**Does every Hold & Win game have jackpots?**
-No. Plenty do, but jackpots are an optional layer. Some games focus on value symbols, collectors or multipliers instead.
-
-**Is filling the grid always tied to a Grand jackpot?**
-No. Some games link a full grid to a specific jackpot or feature, and others don't. The game's own rules decide.
 
 ## The short version
 
