@@ -1,4 +1,5 @@
 ---
+# HOLD: do not publish. Waiting for Noah's approval.
 title: "Hold & Win Slots Explained: How Respins, Bonus Symbols and Jackpots Work"
 date: "2026-09-21T04:29:48Z"
 modified: "2026-12-31T07:00:00Z"
