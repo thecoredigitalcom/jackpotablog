@@ -4,103 +4,113 @@ date: "2026-09-21T04:29:48Z"
 modified: "2026-12-31T07:00:00Z"
 author: "mike-rossi"
 categories: ["slots"]
-excerpt: "What Hold & Win actually means, how the lock-and-respin feature plays out on screen, and why two games with the same mechanic can feel so different"
+excerpt: "How the lock-and-respin feature works, why some studios call it Hold and Spin, and what the jackpot labels above the reels are telling you"
 image:
   src: "/wp-content/uploads/2026/09/hold-and-win-explained-leprechaun.jpg"
   alt: "Leprechaun from 4 Pots Riches looking over a Hold & Win board with gold coins locked in place"
   width: 1408
   height: 768
+takeaways:
+  - "<strong>In a Hold & Win slot, special symbols lock in place</strong> while the empty positions spin again."
+  - "Three respins is a common starting point, and a new symbol often resets the count."
+  - "Hold and Spin is another name for the same kind of feature."
+  - "Jackpots are often paired with Hold & Win, but they're a separate feature, and their names don't rank the same way in every game."
+faq:
+  - q: "Is Hold & Win the same as Hold and Spin?"
+    a: "Generally, yes. Both names describe a feature where special symbols lock in place and the empty positions respin. Studios choose their own branding, so the name on the screen varies."
+  - q: "How many respins does Hold & Win give you?"
+    a: "Three is common, and in many games each new qualifying symbol resets the count to three. It isn't universal, so the game's info screen has the exact number."
+  - q: "Does every Hold & Win game have jackpots?"
+    a: "No. Jackpot tiers are something a studio can add to the feature. Other games build it around value symbols, collectors or multipliers instead."
+  - q: "What happens when the whole grid fills up?"
+    a: "The round usually ends, because there are no empty positions left to spin. Some games tie a full grid to a specific jackpot, and others don't."
+next:
+  text: "Curious how one jackpot can stretch across dozens of games?"
+  label: "Read about progressive jackpots"
+  href: "/progressive-jackpot-slots-shared-jackpots-explained/"
 seo:
-  title: "Hold & Win Slots Explained: How Respins, Bonus Symbols and Jackpots Work | Jackpota Blog"
-  description: "Learn how Hold & Win slots work: locked symbols, respins, special symbols and jackpot tiers, with examples from games in our library."
+  title: "Hold & Win Slots Explained: How They Work | Jackpota Blog"
+  description: "Hold & Win slots lock special symbols in place while the empty spaces respin. See how the feature works, how it relates to Hold and Spin, and where jackpots fit."
+schema:
+  citations:
+    - name: "Cleopatra Wilds: Hold and Win (1X2 Network)"
+      url: "https://www.1x2network.com/games/cleopatra-wilds-hold-and-win/"
+    - name: "777 Jackpot Diamond Hold and Win (Gaming Corps)"
+      url: "https://www.gamingcorps.com/game/777-jackpot-diamond-hold-and-win/"
 wpId: 1461
 ---
 
 Hold & Win is one of those features you understand the moment you see it. A special symbol lands and stays put. The empty spaces spin again. Another symbol lands and joins the first. The board fills in front of you, one locked symbol at a time.
 
-That's the whole idea, and it's a good one. From a design point of view, I like it because it turns a run of separate spins into something with a shape: a grid that builds, gets crowded and eventually resolves. Developers have built a surprising amount of variety on top of that simple loop, which is why two Hold & Win games can feel nothing alike.
+As a product person, I admire how little explaining it needs. As someone who can't walk past a row of jackpot labels without reading every one, I also love what studios build on top of it.
 
 ## What is a Hold & Win slot?
 
-A **Hold & Win slot** is a slot with a respin feature in which certain symbols lock in place while the remaining positions keep spinning. The locked symbols stay on the grid until the feature ends.
+A **Hold & Win slot** is a slot with a respin feature in which special symbols lock in place while the empty positions spin again. The locked symbols stay on the grid until the feature ends.
 
-The feature usually starts when enough qualifying symbols appear in the base game. How many are needed, and which symbols count, depends on the individual game.
+You'll also see the feature called **Hold and Spin**. Studios pick their own branding, but the lock-and-respin loop underneath is the same idea.
 
-Everything else you might see around it (jackpot tiers, multipliers, collectors) is something the developer chose to add. The lock-and-respin loop is the part that makes a game Hold & Win.
+## How does the Hold & Win feature work?
 
-## How the feature plays out on screen
+Most games follow the same four beats:
 
-The details change from title to title, but the sequence most games follow looks like this:
+<ol class="steps steps-4">
+<li><b>It starts</b>Enough special symbols land, and they stay where they are.</li>
+<li><b>The rest respins</b>Empty positions spin again. Locked symbols don't move.</li>
+<li><b>More lock in</b>New special symbols join them, and the respin count often resets.</li>
+<li><b>It ends</b>The respins run out, or there are no empty positions left.</li>
+</ol>
 
-1. **Qualifying symbols start the feature.** They stay where they landed.
-2. **The empty positions respin.** The locked symbols don't move.
-3. **New qualifying symbols lock in too.** In many games, each new one also resets the respin counter.
-4. **The feature ends** when the respins run out or when the game's own end condition is met.
+Three respins is a common starting point, and in many games every new special symbol sets the count back to three. That small counter gives the round its rhythm. It ticks down, a symbol lands, and it jumps back up.
 
-What makes it fun to watch is the board itself. You aren't looking at a fresh set of reels each time. You're looking at the same grid with fewer open spaces and more going on, and that sense of progress is the design doing its job.
+Some games print the starting requirement right on the machine. [Jackpota Hold and Win](https://www.jackpota.com/games/slots/jackpota-hold-and-win) shows five diamonds next to the words "Hold and Win" above its reels. I like that touch. The game introduces its main feature before you've spun a thing.
 
-## What can land during the feature?
+## Which symbols can lock in place?
 
-There's no universal symbol set for Hold & Win. Depending on the game, you might see:
+Each studio picks its own mix, but these are the ones you'll run into most:
 
-- **Value symbols** that display an amount or multiplier
-- **Multiplier symbols** that change other values on the board
-- **Collector symbols** that gather values from symbols already locked in place
-- **Jackpot symbols** tied to named jackpot tiers
-- **Extra-respin or upgrade symbols** that change how the round develops
+- **Value symbols** show a number or multiplier.
+- **Collector symbols** gather the values already locked on the board.
+- **Multiplier symbols** change other values on the board.
+- **Jackpot symbols** carry the name of a jackpot tier.
 
-Most games use only a few of these. Which ones a developer picks, and how they interact, is where individual titles get their personality.
+[Jackpota 777 Hold & Win](https://www.jackpota.com/games/slots/jackpota-777-hold-and-win) makes the last group easy to spot. Its Mini, Mega and Super symbols are bright, round tokens sitting among the classic red, white and blue 7s.
 
-## Hold & Win and jackpots aren't the same thing
+## Where do jackpots fit in?
 
-The two are often paired, so they're easy to blur together. Hold & Win describes the lock-and-respin mechanic. A jackpot is a separate feature that can be built around it.
+This is my favorite part of the screen, and the part people mix up most. **Hold & Win is the lock-and-respin feature. A jackpot is a separate feature that a studio can attach to it.** Plenty of games have both, and either one can exist without the other.
 
-[Cleopatra Wilds Hold and Win](https://www.jackpota.com/games/slots/cleopatra-wilds-hold-and-win) is a good example. Alongside its Hold & Win feature, it displays four named jackpot tiers above the reels: Mini, Minor, Major and Mega. Our own [Jackpota Hold and Win](https://www.jackpota.com/games/slots/jackpota-hold-and-win) takes the same core format and connects it to Jackpota jackpot features.
+The labels have a quirk, too. Look at how two games in our lobby rank theirs:
 
-Labels like [Mini, Minor, Major and Grand](/what-are-jackpot-slots-mini-minor-major-grand-explained/) tell you where a jackpot sits in a game's hierarchy. They don't tell you how that game handles it. For that, the game's own rules are the only reliable source.
+| Rank | [Cleopatra Wilds Hold and Win](https://www.jackpota.com/games/slots/cleopatra-wilds-hold-and-win) | Jackpota 777 Hold & Win |
+| --- | --- | --- |
+| **Highest** | Mega | Grand |
+| **Second** | Major | Super |
+| **Third** | Minor | Mega |
+| **Lowest** | Mini | Mini |
 
-## Hold & Win vs. free-spin features
+Mega sits at the very top in one game and second from the bottom in the other. The word alone doesn't tell you much. You have to read the whole ladder, which is why we wrote a guide to [Mini, Minor, Major and Grand jackpots](/what-are-jackpot-slots-mini-minor-major-grand-explained/).
 
-The quickest way to tell them apart is to watch the reels.
+## How is Hold & Win different from a regular spin?
 
-In a typical free-spin feature, every spin starts over with a new reel layout, even if extras like [wilds or multipliers](/wilds-scatters-and-multipliers-a-beginners-guide-to-slot-symbols/) are active. Hold & Win keeps part of the previous result: locked symbols stay, and only the open spaces spin. Instead of a series of separate spins, you're watching one board develop.
+A regular spin starts from scratch. Hold & Win keeps what has already landed, so you're watching one board develop instead of a string of separate results.
 
-The two can live in the same game, too.
+| | Hold & Win round | Regular spin |
+| --- | --- | --- |
+| **What spins** | Only the empty positions | All the reels |
+| **What carries over** | The locked symbols | Usually nothing |
+| **How it ends** | Respins run out or the grid is full | The reels stop |
 
-## A few Hold & Win games in our library
+Sticky wilds are the closest relative, since they also stay in place. The difference is their job: a [wild](/wilds-scatters-and-multipliers-a-beginners-guide-to-slot-symbols/) stands in for other symbols to complete a combination, while a Hold & Win symbol usually carries its own value or effect.
 
-Our [slots library](https://www.jackpota.com/games/slots) shows how much range one mechanic can cover:
+## How common are Hold & Win games?
 
-- **Jackpota Hold and Win** puts the classic lock-and-respin loop next to our own jackpot features.
-- **Cleopatra Wilds Hold and Win** gives the feature an Egyptian theme, with four jackpot tiers displayed above the reels.
-- **[Jackpota 777 Hold & Win](https://www.jackpota.com/games/slots/jackpota-777-hold-and-win)** brings the format into a classic 7s look, which is a nice reminder that the name describes a mechanic, not a template.
+Very. On December 27, 2026, we counted **544 Hold & Win games among the 2,353 slots in our lobby**. That's 23%, or almost one in four, and they come from 44 different studios. You can see the full spread in our [Hold & Win category](https://www.jackpota.com/games/slots/hold-and-win).
 
-And not every jackpot-focused game uses Hold & Win at all. [Three Jackpota Pots](https://www.jackpota.com/games/slots/three-jackpota-pots) builds its jackpot features into a different format entirely.
+Most of them are recent: 436 of the 544, or 80%, joined our lobby in 2025 or 2026. I dug into the reasons in [why Hold & Win slots are everywhere](/why-hold-and-win-slots-are-everywhere/).
 
-## What changes from one Hold & Win game to the next
+## Getting to know a new Hold & Win game
 
-Once the basic loop is familiar, the differences are what make the category interesting. Two games that look alike at first can differ in:
+When I open one for the first time, I go to the info screen before anything else. It covers the four things that vary most: what starts the feature, what resets the respins, what each special symbol does and what happens if the grid fills. After that, the board makes sense at a glance.
 
-- what starts the feature
-- how many respins it begins with, and what resets the counter
-- which special symbols can appear
-- whether there are jackpot tiers, collectors or multipliers
-- what happens when the grid fills
-- whether other features, such as Sticky Wilds or a free-spin round, sit alongside it
-
-So "Hold & Win" tells you how the feature behaves. The rest of the game's design tells you what happens around it, and the paytable is where each game spells that out.
-
-## Frequently asked questions
-
-**How many respins does Hold & Win give you?**
-It depends on the game. Many titles start the feature with a small set of respins and reset the count when a new qualifying symbol lands, but the exact number and reset rule are set by each game.
-
-**Does every Hold & Win game have jackpots?**
-No. Plenty do, but jackpots are an optional layer. Some games focus on value symbols, collectors or multipliers instead.
-
-**Is filling the grid always tied to a Grand jackpot?**
-No. Some games link a full grid to a specific jackpot or feature, and others don't. The game's own rules decide.
-
-## The short version
-
-Hold & Win is easy to spot once you know the pattern: symbols lock, the open spaces keep spinning, and the board builds from there. What separates one game from another is everything designed around that loop, which is the part worth reading about in each game's info screen. It's entertainment first, and stepping away whenever you like is always fine.
+Then I just enjoy watching it fill. These games are entertainment first, so play at your own pace and step away whenever you like.
