@@ -1,7 +1,7 @@
 ---
 title: "Wild and Scatter Symbols Explained: A Beginner’s Guide to Slot Symbols"
 date: "2026-09-01T07:08:01Z"
-modified: "2026-12-27T09:00:00Z"
+modified: "2026-12-31T07:00:00Z"
 author: "mike-rossi"
 categories: ["slots"]
 excerpt: "What wilds, scatters, multipliers and other special symbols do on the reels, and why each game's paytable has the final word"
@@ -135,7 +135,7 @@ Each symbol has a separate job: the wild completes combinations, the scatter sta
 
 Every slot has a paytable or info screen, and it's the most useful thing in the game for understanding what you're looking at. It covers regular symbol values, what wilds substitute for, how many scatters a feature needs, how multipliers apply and any symbol exclusions.
 
-That matters because the same symbol type can behave differently across titles. In our [slots library](https://www.jackpota.com/games/slots), [Cleopatra Wilds Hold and Win](https://www.jackpota.com/games/slots/cleopatra-wilds-hold-and-win) pairs sticky wilds with bonus reels on a 5×3 grid, and its game page lays out those features. Another title can use the same symbol names in completely different ways.
+That matters because the same symbol type can behave differently across titles. In our [slots library](https://www.jackpota.com/games/slots), [Cleopatra Wilds Hold and Win](https://www.jackpota.com/games/slots/cleopatra-wilds-hold-and-win) shows four jackpot tiers (Mini, Minor, Major and Mega) above a 5×3 grid. Another title can use the same symbol names in completely different ways.
 
 When you open an unfamiliar game, a quick routine helps:
 
