@@ -1,7 +1,7 @@
 ---
 title: "Hold & Win Slots Explained: How Respins, Bonus Symbols and Jackpots Work"
 date: "2026-09-21T04:29:48Z"
-modified: "2026-11-01T18:00:00Z"
+modified: "2026-12-31T07:00:00Z"
 author: "mike-rossi"
 categories: ["slots"]
 excerpt: "What Hold & Win actually means, how the lock-and-respin feature plays out on screen, and why two games with the same mechanic can feel so different"
@@ -55,7 +55,7 @@ Most games use only a few of these. Which ones a developer picks, and how they i
 
 The two are often paired, so they're easy to blur together. Hold & Win describes the lock-and-respin mechanic. A jackpot is a separate feature that can be built around it.
 
-[Cleopatra Wilds Hold and Win](https://www.jackpota.com/games/slots/cleopatra-wilds-hold-and-win) is a good example. It pairs the Hold & Win feature with Sticky Wilds, a free-spin round and several named jackpot tiers. Our own [Jackpota Hold and Win](https://www.jackpota.com/games/slots/jackpota-hold-and-win) takes the same core format and connects it to Jackpota jackpot features.
+[Cleopatra Wilds Hold and Win](https://www.jackpota.com/games/slots/cleopatra-wilds-hold-and-win) is a good example. Alongside its Hold & Win feature, it displays four named jackpot tiers above the reels: Mini, Minor, Major and Mega. Our own [Jackpota Hold and Win](https://www.jackpota.com/games/slots/jackpota-hold-and-win) takes the same core format and connects it to Jackpota jackpot features.
 
 Labels like [Mini, Minor, Major and Grand](/what-are-jackpot-slots-mini-minor-major-grand-explained/) tell you where a jackpot sits in a game's hierarchy. They don't tell you how that game handles it. For that, the game's own rules are the only reliable source.
 
@@ -65,14 +65,14 @@ The quickest way to tell them apart is to watch the reels.
 
 In a typical free-spin feature, every spin starts over with a new reel layout, even if extras like [wilds or multipliers](/wilds-scatters-and-multipliers-a-beginners-guide-to-slot-symbols/) are active. Hold & Win keeps part of the previous result: locked symbols stay, and only the open spaces spin. Instead of a series of separate spins, you're watching one board develop.
 
-The two can live in the same game, too. Cleopatra Wilds Hold and Win includes both.
+The two can live in the same game, too.
 
 ## A few Hold & Win games in our library
 
 Our [slots library](https://www.jackpota.com/games/slots) shows how much range one mechanic can cover:
 
 - **Jackpota Hold and Win** puts the classic lock-and-respin loop next to our own jackpot features.
-- **Cleopatra Wilds Hold and Win** treats Hold & Win as one part of a bigger feature set, alongside Sticky Wilds and a free-spin round.
+- **Cleopatra Wilds Hold and Win** gives the feature an Egyptian theme, with four jackpot tiers displayed above the reels.
 - **[Jackpota 777 Hold & Win](https://www.jackpota.com/games/slots/jackpota-777-hold-and-win)** brings the format into a classic 7s look, which is a nice reminder that the name describes a mechanic, not a template.
 
 And not every jackpot-focused game uses Hold & Win at all. [Three Jackpota Pots](https://www.jackpota.com/games/slots/three-jackpota-pots) builds its jackpot features into a different format entirely.
