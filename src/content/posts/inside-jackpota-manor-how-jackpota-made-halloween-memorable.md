@@ -11,7 +11,7 @@ image:
   height: 768
 seo:
   title: "Inside Jackpota Manor: How We Made Halloween 2026 Memorable | Jackpota Blog"
-  description: "This October we told Halloween as a five-chapter story, from The Curse Awakes to The Escape, with our Jackpota Manor video series, a spooky makeover and themed games."
+  description: "How we told Halloween 2026 as a five-chapter story, from The Curse Awakes to The Escape, with our Jackpota Manor video series and themed games."
 draft: false
 ---
 

@@ -2,36 +2,42 @@
   {
     "slug": "classic",
     "name": "Classic",
+    "metaDescription": "",
     "description": "The timeless category for retro or evergreen casino games—fruit machines, classic slots, and old-school card and dice games.",
     "wpId": 20
   },
   {
     "slug": "instant-games",
     "name": "Social Casino Guides",
+    "metaDescription": "Guides to social casino games: how free-to-play works, getting around our app, choosing games that suit you and simple habits that keep play fun.",
     "description": "Guides to how social casino games work, playing on your phone, and keeping play fun.",
     "wpId": 18
   },
   {
     "slug": "slots",
     "name": "Slots",
+    "metaDescription": "Our slot guides explain wilds, scatters, Hold & Win, progressive jackpots and Mini to Grand tiers, plus the themes behind the games in our lobby.",
     "description": "Slot guides: symbols, features, Hold & Win, jackpots and the themes behind the games.",
     "wpId": 17
   },
   {
     "slug": "social-live-casino",
     "name": "Social Live Casino",
+    "metaDescription": "How live-hosted social casino games work: blackjack, roulette, Sic Bo and game shows, explained from a dealer's perspective.",
     "description": "Guides to hosted and live-dealer social casino games, from blackjack and roulette to game shows.",
     "wpId": 21
   },
   {
     "slug": "table-games",
     "name": "Table Games",
+    "metaDescription": "Learn how blackjack works from the dealer's side of the table: card values, the flow of a hand, the dealer's fixed rules and stories from a former dealer.",
     "description": "Rules and guides for blackjack and other table games, explained from the dealer's side.",
     "wpId": 19
   },
   {
     "slug": "uncategorized",
     "name": "Uncategorized",
+    "metaDescription": "",
     "description": "",
     "wpId": 1
   }

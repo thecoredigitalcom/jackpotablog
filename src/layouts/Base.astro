@@ -25,7 +25,9 @@ interface Props {
 
 const p = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const description = p.description || SITE.description;
+// Paginated pages (/page/2/ and up) get a page number so every description stays unique.
+const pageNo = Astro.url.pathname.match(/\/page\/(\d+)\/?$/)?.[1];
+const description = (pageNo ? `Page ${pageNo}: ` : '') + (p.description || SITE.description);
 const image = new URL(p.image || SITE.ogImage, SITE.url).href;
 const robots = !SITE.indexing
   ? 'noindex, nofollow'

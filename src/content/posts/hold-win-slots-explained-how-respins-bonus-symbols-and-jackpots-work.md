@@ -30,7 +30,7 @@ next:
   href: "/progressive-jackpot-slots-shared-jackpots-explained/"
 seo:
   title: "Hold & Win Slots Explained: How They Work | Jackpota Blog"
-  description: "Hold & Win slots lock special symbols in place while the empty spaces respin. See how the feature works, how it relates to Hold and Spin, and where jackpots fit."
+  description: "Hold & Win slots lock special symbols in place while empty spaces respin. See how the feature works, how it compares to Hold and Spin, and where jackpots fit."
 schema:
   citations:
     - name: "Cleopatra Wilds: Hold and Win (1X2 Network)"
